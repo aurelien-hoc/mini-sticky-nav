@@ -66,49 +66,49 @@ try {
             switch (pagename) {
                 case "mini-3-door-hatch":
                     configCode = "range/mini-3-door-hatch/configure.html"
-                    financeCode = "MINI-Hatch3p-Cooper-Greenwich-295-XR31-ZGW-310320"
+                    financeCode = "mini-hatch"
                     carlineParameter = "F56"
                     regionId = "page_produit"
                     break;
                 case "mini-5-door-hatch":
                     configCode = "range/mini-5-door-hatch/configure.html"
-                    financeCode = "MINI-Hatch5p-Cooper-Greenwich-330-XU71-ZGW-310320"
+                    financeCode = "mini-hatch"
                     carlineParameter = "F55"
                     regionId = "page_produit"
                     break;
                 case "mini-convertible":
                     configCode = "range/mini-convertible/configure.html"
-                    financeCode = "MINI-Cabrio-Cooper-Greenwich-350-WJ31-ZGW-310320"
+                    financeCode = "mini-cabrio"
                     carlineParameter = "F57"
                     regionId = "page_produit"
                     break;
                 case "mini-clubman":
                     configCode = "range/mini-clubman/configure.html"
-                    financeCode = "MINI-Clubman-One-Canonbury-340-LV11-ZCU-310320"
+                    financeCode = "mini-clubman"
                     carlineParameter = "F54"
                     regionId = "page_produit"
                     break;
                 case "mini-countryman":
                     configCode = "range/mini-countryman/configure.html"
-                    financeCode = "MINI-Countryman-One-Longstone-340-YW11-ZLG-310320"
+                    financeCode = "mini-countryman"
                     carlineParameter = "F60"
                     regionId = "page_produit"
                     break;
                 case "mini-greenwich":
                     configCode = "range/mini-3-door-hatch/configure.html"
-                    financeCode = "MINI-Hatch3p-Cooper-Greenwich-295-XR31-ZGW-310320"
+                    financeCode = "mini-hatch"
                     carlineParameter = "R59A"
                     regionId = "page_produit"
                     break;
                 case "mini-clubman-canonbury":
                     configCode = "range/mini-clubman/configure.html"
-                    financeCode = "MINI-Clubman-One-Canonbury-340-LV11-ZCU-310320"
+                    financeCode = "mini-clubman"
                     carlineParameter = "R56"
                     regionId = "page_produit"
                     break;
                 case "mini-countryman-longstone":
                     configCode = "range/mini-countryman/configure.html"
-                    financeCode = "MINI-Countryman-One-Longstone-340-YW11-ZLG-310320"
+                    financeCode = "mini-countryman"
                     carlineParameter = "R57"
                     regionId = "page_produit"
                     break;
@@ -120,13 +120,13 @@ try {
                     break;
                 case "electric":
                     configCode = "range/electric/configure.html"
-                    financeCode = "MINI-Hatch3p-CooperSE-Greenwich-360-XP31-ZGV-310320"
+                    financeCode = "mini-electric-f56/"
                     carlineParameter = "F56E"
                     regionId = "page_produit"
                     break;
                 case "mini-countryman-hybride":
                     configCode = "range/mini-countryman-hybride/configure.html"
-                    financeCode = "MINI-Countryman-CooperSE-Longstone-495-YU71-ZLG-310320"
+                    financeCode = "mini-countryman"
                     carlineParameter = "YU71"
                     regionId = "page_produit"
                     break;
@@ -270,8 +270,8 @@ try {
                 urlOffer = " href=https://www.mini.fr/fr_FR/home/offre.html?carlineId=" + carlineParameter,
                 urlEssai = " href=https://www.mini.fr/fr_FR/home/essai.html?carlineId=" + carlineParameter,
                 urlBrochure = " href=https://www.mini.fr/fr_FR/home/brochure.html?carlineId=" + carlineParameter,
-                urlFinance = " href=https://www.minifinance-online.fr/" + financeCode,
-                urlAtelier = " href=https://www.mini.fr/fr_FR/home/services/Tarifs-RDV-Atelier-MINI.html",
+                urlFinance = " href=https://demandefinancement.mini.fr/on/" + financeCode,
+                urlAtelier = " href=https://entretien.mini.fr/",
                 urlCenter = " href=https://www.mini.fr/fr_FR/home/mini-centres/mini-dealer-locator.html",
                 urlKMI = " href=http://www.contact-mini.fr",
                 classActiveLocator = "",
