@@ -21,6 +21,7 @@ try {
             (urlNoParam.indexOf('/fr_FR/home/range/mini-convertible.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/range/mini-5-door-hatch.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/range/mini-3-door-hatch.html') != -1) ||
+            (urlNoParam.indexOf('/fr_FR/home/range/mini-phev') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/btob/OffreMINICountrymanHybride.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/range/mini-connected.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/footer/consumptionandemissions.html') != -1) ||
@@ -126,6 +127,12 @@ try {
                     break;
                 case "mini-countryman-hybride":
                     configCode = "range/mini-countryman-hybride/configure.html"
+                    financeCode = "mini-countryman"
+                    carlineParameter = "YU71"
+                    regionId = "page_produit"
+                    break;
+                case "mini-phev":
+                    configCode = "range/mini-phev/configure.html"
                     financeCode = "mini-countryman"
                     carlineParameter = "YU71"
                     regionId = "page_produit"
