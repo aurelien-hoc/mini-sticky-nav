@@ -35,6 +35,10 @@ try {
             (urlNoParam.indexOf('/fr_FR/home/news/MariageUK.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/news/mobilisons-nous.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home/news/electrify.html') != -1) ||
+            (urlNoParam.indexOf('/fr_FR/home/electromobility.html') != -1) ||
+            (urlNoParam.indexOf('/fr_FR/home/electromobility/charging.html') != -1) ||
+            (urlNoParam.indexOf('/fr_FR/home/electromobility/range.html') != -1) ||
+            (urlNoParam.indexOf('/fr_FR/home/electromobility/subsidy-and-savings.html') != -1) ||
             (urlNoParam.indexOf('/fr_FR/home.html') != -1)) {
 
 
