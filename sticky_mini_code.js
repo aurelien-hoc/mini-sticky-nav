@@ -44,7 +44,7 @@ try {
            //do not display sticky nav on mobile for these urls
             if (isMobile() &&
                 ((urlNoParam.indexOf('/fr_FR/home/electromobility') !== -1 ) ||
-                 (urlNoParam.indexOf('/fr_FR/home/range/electric') !== -1 ))
+                 (urlNoParam.indexOf('/fr_FR/home/range/') !== -1 ))
             ){
                 return false
             }
