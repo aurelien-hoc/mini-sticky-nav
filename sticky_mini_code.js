@@ -263,12 +263,14 @@ try {
                         hideCTAFinance = hide;
                         hideCTAFinanceLine = hide;
                     }
+                    hideCTABrochure = hide;
                     break;
                 case "4":
                     hideCTACenter = hide;
                     hideCTAKMI = hide;
                     hideCTAFinance = hide;
 					hideCTAOffre = hide;
+                    hideCTABrochure = hide;
                     break;
                 case "5":
                     hideCTAConfig = hide;
@@ -284,6 +286,7 @@ try {
                     hideCTAFinance = hide;
                     hideCTAAtelier = hide;
 					hideCTAOffre = hide;
+                    hideCTABrochure = hide;
                     break;
                 default:
                     hideCTAConfig = hide;
