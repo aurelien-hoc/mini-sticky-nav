@@ -258,7 +258,6 @@ try {
                     hideCTAOffre = hide;
                     hideCTAAtelier = hide;
                     hideCTACenter = hide;
-                    hideCTAKMI = hide;
                     if (pagename === "john-cooper-works") {
                         hideCTAFinance = hide;
                         hideCTAFinanceLine = hide;
@@ -267,7 +266,6 @@ try {
                     break;
                 case "4":
                     hideCTACenter = hide;
-                    hideCTAKMI = hide;
                     hideCTAFinance = hide;
 					hideCTAOffre = hide;
                     hideCTABrochure = hide;
@@ -278,11 +276,10 @@ try {
                     hideCTABrochure = hide;
                     hideCTAOffre = hide;
                     hideCTAFinance = hide;
-					hideCTAKMI = hide;
+                    hideCTAKMI = hide;
                     break;
                 case "6":
                     hideCTACenter = hide;
-                    hideCTAKMI = hide;
                     hideCTAFinance = hide;
                     hideCTAAtelier = hide;
 					hideCTAOffre = hide;
@@ -308,7 +305,7 @@ try {
                 urlFinance = " href=https://demandefinancement.mini.fr/on/" + financeCode,
                 urlAtelier = " href=https://entretien.mini.fr/",
                 urlCenter = " href=https://www.mini.fr/fr_FR/home/mini-centres/mini-dealer-locator.html",
-                urlKMI = " href=http://www.contact-mini.fr",
+                urlKMI = " href=https://www.mini.fr/fr_FR/home/contact.html",
                 classActiveLocator = "",
                 classActiveAtelier = "",
                 classActiveBrochure = "",
