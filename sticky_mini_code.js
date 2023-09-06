@@ -300,7 +300,7 @@ try {
 
             var urlConfig = " href=https://www.mini.fr/fr_FR/home/" + configCode,
             urlOffer = " href=https://www.mini.fr" + pagePathnameNoHTML + "/rfo.html",
-            urlEssai = " href=https://www.mini.fr" + pagePathnameNoHTML + "/tda.html",
+            urlEssai = " href=https://www.mini.fr/fr-fr/mymini/public/testdrivebooking",
             urlBrochure = " href=https://www.mini.fr" + pagePathnameNoHTML + "/brochure.html",
                 urlFinance = " href=https://demandefinancement.mini.fr/on/" + financeCode,
                 urlAtelier = " href=https://entretien.mini.fr/",
